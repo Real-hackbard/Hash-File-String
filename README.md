@@ -258,7 +258,7 @@ StoreToArray is a pointer to array of LongWord which receives all avaible HashTy
 ### :wrench: Functions:
 * Full unicode support
 * Upper/lower case
-* Export valus to file
+* Export values to file
 
 <br>
 
