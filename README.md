@@ -256,7 +256,7 @@ StoreToArray is a pointer to array of LongWord which receives all avaible HashTy
 
 <img width="700" height="494" alt="Hash calculate" src="https://github.com/user-attachments/assets/0a81ed06-6667-417a-872a-dff0546185af" />
 
-<br>
+<br><br>
 
 The Jenkins hash functions are a family of [non-cryptographic hash functions](https://en.wikipedia.org/wiki/Non-cryptographic_hash_function) for multi-byte keys designed by Bob Jenkins. The first one was formally published in 1997.
 
