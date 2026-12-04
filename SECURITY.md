@@ -9,6 +9,7 @@ currently being supported with security updates.
 | ------- | ------------------ |
 | 1.0.x   | :white_check_mark: Delphi7 Pro |
 | 1.0.x   | :white_check_mark: Delphi7 C++ Pro |
+| 1.0.x   | :white_check_mark: Delphi11,11 new VCL hash |
 
 ## Reporting a Vulnerability
 
