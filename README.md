@@ -255,8 +255,6 @@ StoreToArray is a pointer to array of LongWord which receives all avaible HashTy
 
 <img width="700" height="494" alt="Hash calculate" src="https://github.com/user-attachments/assets/0a81ed06-6667-417a-872a-dff0546185af" />
 
-<br>
-
 ### :wrench: Functions:
 * Full unicode support
 * Upper/lower case
