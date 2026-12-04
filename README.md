@@ -248,9 +248,9 @@ StoreToArray is a pointer to array of LongWord which receives all avaible HashTy
 * [SHA512](https://www.hashgenerator.de/en/docs/algorithms/sha-2/what-is-sha-512/)
 * SHA512 (224)
 * SHA512 (256)
-* MD5
-* FNV 32-bit (string & value)
-* Bob Jenkins (string, Value A & B)
+* [MD5](https://en.wikipedia.org/wiki/MD5)
+* [FNV 32-bit](https://en.wikipedia.org/wiki/Fowler%E2%80%93Noll%E2%80%93Vo_hash_function) (string & value)
+* [Bob Jenkins](https://en.wikipedia.org/wiki/Jenkins_hash_function) (string, Value A & B)
 
 <br>
 
