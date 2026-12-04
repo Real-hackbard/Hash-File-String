@@ -270,7 +270,16 @@ The non-cryptographic hash functions (NCHFs) are hash functions intended for app
 ### :speech_balloon: Fowler–Noll–Vo hash function:
 Fowler–Noll–Vo (or FNV) is a non-cryptographic hash function created by Glenn Fowler, [Landon Curt Noll](https://en.wikipedia.org/wiki/Landon_Curt_Noll), and Kiem-Phong Vo.
 
-The basis of the FNV hash algorithm was taken from an idea sent as reviewer comments to the IEEE POSIX P1003.2 committee by Glenn Fowler and Phong Vo in 1991. In a subsequent ballot round, Landon Curt Noll improved on their algorithm. In an email message to Noll, they named it the Fowler/Noll/Vo or FNV hash.
+The basis of the FNV hash algorithm was taken from an idea sent as reviewer comments to the [IEEE POSIX P1003.2](https://en.wikipedia.org/wiki/POSIX) committee by Glenn Fowler and Phong Vo in 1991. In a subsequent ballot round, Landon Curt Noll improved on their algorithm. In an email message to Noll, they named it the Fowler/Noll/Vo or FNV hash.
+
+As an example, consider the 64-bit FNV-1 hash:
+* All variables, except for byte_of_data, are 64-bit unsigned integers.
+* The variable, byte_of_data, is an 8-bit unsigned integer.
+* The FNV_offset_basis is the 64-bit value: 14695981039346656037 (in hex, 0xcbf29ce484222325).
+* The FNV_prime is the 64-bit value 1099511628211 (in hex, 0x100000001b3).
+* The multiply returns the lower 64 bits of the product.
+* The XOR is an 8-bit operation that modifies only the lower 8-bits of the hash value.
+* The hash value returned is a 64-bit unsigned integer.
 
 <br><br>
 
