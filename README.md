@@ -262,10 +262,15 @@ StoreToArray is a pointer to array of LongWord which receives all avaible HashTy
 
 <br>
 
+### :speech_balloon: Bob Jenkins hash function:
 The Jenkins hash functions are a family of [non-cryptographic hash functions](https://en.wikipedia.org/wiki/Non-cryptographic_hash_function) for multi-byte keys designed by Bob Jenkins. The first one was formally published in 1997.
 
 The non-cryptographic hash functions (NCHFs) are hash functions intended for applications that do not need the rigorous security requirements of the [cryptographic hash functions](https://en.wikipedia.org/wiki/Cryptographic_hash_function) (e.g., preimage resistance) and therefore can be faster and less resource-intensive. Typical examples of CPU-optimized non-cryptographic hashes include FNV-1a and [Murmur3](https://en.wikipedia.org/wiki/MurmurHash). Some non-cryptographic hash functions are used in cryptographic applications (usually in combination with other cryptographic primitives); in this case they are described as universal hash functions.
 
+### :speech_balloon: Fowler–Noll–Vo hash function:
+Fowler–Noll–Vo (or FNV) is a non-cryptographic hash function created by Glenn Fowler, [Landon Curt Noll](https://en.wikipedia.org/wiki/Landon_Curt_Noll), and Kiem-Phong Vo.
+
+The basis of the FNV hash algorithm was taken from an idea sent as reviewer comments to the IEEE POSIX P1003.2 committee by Glenn Fowler and Phong Vo in 1991. In a subsequent ballot round, Landon Curt Noll improved on their algorithm. In an email message to Noll, they named it the Fowler/Noll/Vo or FNV hash.
 
 <br><br>
 
