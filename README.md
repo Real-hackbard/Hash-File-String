@@ -260,14 +260,14 @@ StoreToArray is a pointer to array of LongWord which receives all avaible HashTy
 * Upper/lower case
 * Export valus to file
 
-<br><br>
+<br>
 
 The Jenkins hash functions are a family of [non-cryptographic hash functions](https://en.wikipedia.org/wiki/Non-cryptographic_hash_function) for multi-byte keys designed by Bob Jenkins. The first one was formally published in 1997.
 
 The non-cryptographic hash functions (NCHFs) are hash functions intended for applications that do not need the rigorous security requirements of the [cryptographic hash functions](https://en.wikipedia.org/wiki/Cryptographic_hash_function) (e.g., preimage resistance) and therefore can be faster and less resource-intensive. Typical examples of CPU-optimized non-cryptographic hashes include FNV-1a and [Murmur3](https://en.wikipedia.org/wiki/MurmurHash). Some non-cryptographic hash functions are used in cryptographic applications (usually in combination with other cryptographic primitives); in this case they are described as universal hash functions.
 
 
-<br>
+<br><br>
 
 ### HashLib! testing
 I've made a unit(HashTest.pas) which helps with testing the whole library for proper working.
