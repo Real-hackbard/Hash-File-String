@@ -234,6 +234,33 @@ StoreToArray is a pointer to array of LongWord which receives all avaible HashTy
 
 </br>
 
+# Hash file & string new VCL
+
+<br>
+
+![Compiler](https://github.com/user-attachments/assets/a916143d-3f1b-4e1f-b1e0-1067ef9e0401) ![10 Seattle](https://github.com/user-attachments/assets/c70b7f21-688a-4239-87c9-9a03a8ff25ab) ![10 1 Berlin](https://github.com/user-attachments/assets/bdcd48fc-9f09-4830-b82e-d38c20492362) ![10 2 Tokyo](https://github.com/user-attachments/assets/5bdb9f86-7f44-4f7e-aed2-dd08de170bd5) ![10 3 Rio](https://github.com/user-attachments/assets/e7d09817-54b6-4d71-a373-22ee179cd49c)  ![10 4 Sydney](https://github.com/user-attachments/assets/e75342ca-1e24-4a7e-8fe3-ce22f307d881) ![11 Alexandria](https://github.com/user-attachments/assets/64f150d0-286a-4edd-acab-9f77f92d68ad) ![12 Athens](https://github.com/user-attachments/assets/59700807-6abf-4e6d-9439-5dc70fc0ceca)  
+
+### Calculating;
+* [SHA1](https://en.wikipedia.org/wiki/SHA-1)
+* [SHA224](https://en.wikipedia.org/wiki/SHA-2)
+* [SHA256](https://www.blockwiki.org/sha256?lang=en)
+* [SHA384](https://www.hashgenerator.de/en/docs/algorithms/sha-2/what-is-sha-384/)
+* [SHA512](https://www.hashgenerator.de/en/docs/algorithms/sha-2/what-is-sha-512/)
+* SHA512 (224)
+* SHA512 (256)
+* MD5
+* FNV 32-bit (string & value)
+* Bob Jenkins (string, Value A & B)
+
+<br>
+
+<img width="700" height="494" alt="Hash calculate" src="https://github.com/user-attachments/assets/0a81ed06-6667-417a-872a-dff0546185af" />
+
+<br>
+
+
+
+
 ### HashLib! testing
 I've made a unit(HashTest.pas) which helps with testing the whole library for proper working.
 
