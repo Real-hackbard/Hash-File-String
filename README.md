@@ -269,7 +269,7 @@ The non-cryptographic hash functions (NCHFs) are hash functions intended for app
 
 <br><br>
 
-### HashLib! testing
+# :speech_balloon: HashLib! testing
 I've made a unit(HashTest.pas) which helps with testing the whole library for proper working.
 
 function HashTestLibrary: LongWord;
